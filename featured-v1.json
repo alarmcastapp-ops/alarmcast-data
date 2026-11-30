@@ -1,6 +1,13 @@
 {
   "partners": [
     {
+      "name": "Historical True Crime",
+      "artworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/3036829/3036829-1750875826679-df5c10c0b97de.jpg",
+      "feedUrl": "https://anchor.fm/s/12b26bd4/podcast/rss",
+      "itunesId": 1642739746,
+      "lang": "en"
+    },
+    {
       "name": "So There I Was",
       "artworkUrl": "https://sothereiwas.us/wp-content/uploads/2024/05/sitelogo.jpg",
       "feedUrl": "https://sothereiwas.us/?feed=podcast",
