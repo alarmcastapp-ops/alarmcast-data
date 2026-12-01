@@ -1,6 +1,13 @@
 {
   "partners": [
     {
+      "name": "Had To, Got To, Must",
+      "artworkUrl": "https://storage.buzzsprout.com/h20yjr4nz9xikpj6ig95pkmcxqd0?.jpg",
+      "feedUrl": "https://rss.buzzsprout.com/2363800.rss",
+      "itunesId": 1745968522,
+      "lang": "en"
+    },
+    {
       "name": "Historical True Crime",
       "artworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/3036829/3036829-1750875826679-df5c10c0b97de.jpg",
       "feedUrl": "https://anchor.fm/s/12b26bd4/podcast/rss",
