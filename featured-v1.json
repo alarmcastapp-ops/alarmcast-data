@@ -1,6 +1,13 @@
 {
   "partners": [
     {
+      "name": "DeHuff Uncensored",
+      "artworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45683971/45683971-1786112554677-5ec48900bd195.jpg",
+      "feedUrl": "https://anchor.fm/s/110e4cbac/podcast/rss",
+      "itunesId": 1564203064,
+      "lang": "en"
+    },
+    {
       "name": "Women of Substance Music Podcast",
       "artworkUrl": "https://feeds.podetize.com/iv5qX_T_f.jpg",
       "feedUrl": "https://feeds.podetize.com/rss/tYZwrcsVxC",
