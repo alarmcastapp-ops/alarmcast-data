@@ -1,6 +1,13 @@
 {
   "partners": [
     {
+      "name": "Women of Substance Music Podcast",
+      "artworkUrl": "https://feeds.podetize.com/iv5qX_T_f.jpg",
+      "feedUrl": "https://feeds.podetize.com/rss/tYZwrcsVxC",
+      "itunesId": 939201604,
+      "lang": "en"
+    },
+    {
       "name": "Had To, Got To, Must",
       "artworkUrl": "https://storage.buzzsprout.com/h20yjr4nz9xikpj6ig95pkmcxqd0?.jpg",
       "feedUrl": "https://rss.buzzsprout.com/2363800.rss",
