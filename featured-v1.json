@@ -1,6 +1,13 @@
 {
   "partners": [
     {
+      "name": "FUT IN REVIEW",
+      "artworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/9413134/9413134-1785525229588-cf9ca7a46fad7.jpg",
+      "feedUrl": "https://anchor.fm/s/38b3e3f8/podcast/rss",
+      "itunesId": 1474516796,
+      "lang": "en"
+    },
+    {
       "name": "Escape the Mojoverse",
       "artworkUrl": "https://assets.pippa.io/shows/66a015848eb1dacc5fcb0b92/1724244652946-a3172fc5-7785-4ebd-bda9-5d497019ac89.jpeg",
       "feedUrl": "https://feeds.acast.com/public/shows/66a015848eb1dacc5fcb0b92",
