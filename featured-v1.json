@@ -1,6 +1,13 @@
 {
   "partners": [
     {
+      "name": "Lore Boys",
+      "artworkUrl": "https://assets.pippa.io/shows/5aa92f7360eeb35459c1d96f/1758587283700-fbfc8415-7b99-4078-a4d0-addeeb0fdc88.jpeg",
+      "feedUrl": "https://feeds.acast.com/public/shows/5aa92f7360eeb35459c1d96f",
+      "itunesId": 1242170412,
+      "lang": "en"
+    },
+    {
       "name": "Had To, Got To, Must",
       "artworkUrl": "https://storage.buzzsprout.com/h20yjr4nz9xikpj6ig95pkmcxqd0?.jpg",
       "feedUrl": "https://rss.buzzsprout.com/2363800.rss",
