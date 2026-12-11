@@ -107,7 +107,7 @@
     },
     {
       "name": "ThreadTalk",
-      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/23fe8906-da0d-11f1-831c-e757a330238d/image/3c4a68c95ad31dca957612a9d1728fe2.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/23fe8906-da0d-11f1-831c-e757a330238d/image/3c4a68c95ad31dca957612a9d1728fe2.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "feedUrl": "https://rss.art19.com/the-reddit-review-show",
       "itunesId": 1721984466,
       "lang": "en"
