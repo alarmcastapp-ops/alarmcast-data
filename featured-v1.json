@@ -1,17 +1,17 @@
 {
   "partners": [
     {
-      "name": "Beantown Podcast",
-      "artworkUrl": "https://i1.sndcdn.com/avatars-BvDbprsOBYhkVhEC-vkupxQ-original.jpg",
-      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:393980355/sounds.rss",
-      "itunesId": 1352722378,
-      "lang": "en"
-    },
-    {
       "name": "Redesigning Health and Home",
       "artworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/39200694/39200694-1764442764768-1ef359d95569e.jpg",
       "feedUrl": "https://anchor.fm/s/ea401998/podcast/rss",
       "itunesId": 1799868338,
+      "lang": "en"
+    },
+    {
+      "name": "Beantown Podcast",
+      "artworkUrl": "https://i1.sndcdn.com/avatars-BvDbprsOBYhkVhEC-vkupxQ-original.jpg",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:393980355/sounds.rss",
+      "itunesId": 1352722378,
       "lang": "en"
     },
     {
